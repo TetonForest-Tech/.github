@@ -37,6 +37,12 @@ Our goal is to contribute to the open-source community through developer utiliti
 
 We welcome opportunities to collaborate with developers, technology partners, and organizations that share our passion for solving real-world problems.
 
+### Globalping
+
+[![Globalping Probe Host](https://img.shields.io/badge/Globalping-Probe%20Host-2ea44f)](https://globalping.io)
+
+We contribute infrastructure to Globalping's global network as a community probe host.
+
 ## Our Philosophy
 
 Build with purpose. Automate where possible. Simplify complexity. Never stop improving.
